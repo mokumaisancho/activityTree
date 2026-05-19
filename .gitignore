@@ -1,0 +1,15 @@
+# Private session data — never commit
+private/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+
+# OS files
+.DS_Store
+
+# Local MCP config (may contain paths)
+.mcp.json
